@@ -1,0 +1,8 @@
+The OpenPSV project is developed using Amazon Amplify framework. For help you can use the Amazon Amplify Documentation (https://aws.amazon.com/amplify/resources/).
+
+AWS Amplify is a set of tools and services that can be used together or on their own, to help front-end web and mobile developers build scalable full stack applications, powered by AWS. Amplify supports popular web frameworks including JavaScript, React, Angular, Vue, Next.js, and mobile platforms including Android, iOS, React Native, Ionic, Flutter.
+
+The Amplify Command Line Interface (CLI) is a toolchain to configure and maintain an app backend from your local desktop. Configure cloud functionality using the CLI's interactive workflow and intuitive use cases such as auth, storage, API. Test features locally and deploy multiple environments. All configured resources are available to customers as infrastructure-as-code templates enabling better team collaboration and easy integration with Amplify's CI/CD workflow.
+
+For automation of serverless application development workflows Amazon Amplify CLI can be used together with Amazon Serverless Application Model (https://aws.amazon.com/serverless/sam/). SAM templates provide shorthand syntax to express resources and event source mappings, it provides infrastructure as code (IaC) for serverless applications. SAM CLI provides tooling for local development, debugging, build, packaging, and deployment for serverless applications.
+ 
