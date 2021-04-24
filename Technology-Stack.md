@@ -4,4 +4,3 @@ The front end communicates user requests via a REST API that has been implemente
 
 The front end code has been stored and served from an AWS S3 bucket. Another AWS S3 bucket provides storage for documents uploaded by users of the application. A third S3 bucket is populated with bulk patent data from USPTO and is used to easily procure patent data in textual form. A DynamoDB instance acts as a repository for information generated during text mining and user annotations/edits. The set of languages required for this implementation therefore consisted of Python, JavaScript, HTML and CSS.
 
-![OpenPSV Architecture](https://github.com/annaromanova/OpenPSV-Documentation/blob/main/images/OpenPSVarchitecture.png)
