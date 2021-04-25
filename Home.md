@@ -1,4 +1,4 @@
-<img align="right" width="100" height="100" src="https://github.com/annaromanova/OpenPSV-Documentation/blob/main/images/OpenPSVlogo126.png">
+<img align="right" width="100" height="100" src="https://github.com/annaromanova/OpenPSV-Documentation/blob/main/images/OpenPSVlogo126New.png">
 
 
 
