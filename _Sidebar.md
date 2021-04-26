@@ -1,4 +1,5 @@
-1. [Home](https://github.com/patent-analysis/OpenPSV-Documentation/wiki)
+[Home](https://github.com/patent-analysis/OpenPSV-Documentation/wiki)
+1. [Project overview](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/1.-Project-overview)
 1. [Technology Stack](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/2.-Technology-Stack)
 1. [Amazon AWS Amplify](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/3.-Amazon-AWS-Amplify)
 1. [Frontend](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/4.-Frontend)
