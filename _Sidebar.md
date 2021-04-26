@@ -11,4 +11,5 @@
 1. [Text mining](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/11.-Text-mining)
 1. [USPTO](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/12.-USPTO)
 1. [Bioinformatics](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/13.-Bioinformatics)
+1. [Data Sets](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/14.-Data-Sets)
 
