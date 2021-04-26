@@ -1,2 +1,10 @@
-* [Home](https://github.com/patent-analysis/OpenPSV-Documentation/wiki)
-* [1. Technology Stack](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/1.-Technology-Stack)
+1. [Home](https://github.com/patent-analysis/OpenPSV-Documentation/wiki)
+1. [Technology Stack](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/1.-Technology-Stack)
+1. [Amazon AWS Amplify](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/2.-Amazon-AWS-Amplify)
+1. [Frontend](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/3.-Frontend)
+1. [Backend](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/4.-Backend)
+1. [REST-APIs](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/5.-REST-APIs)
+1. [Authentication](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/6.-Authentication)
+1. [Patents Database](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/7.-Patents-Database)
+1. [Amazon S3 buckets](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/8.-Amazon-S3-buckets)
+
