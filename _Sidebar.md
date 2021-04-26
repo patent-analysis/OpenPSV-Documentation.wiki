@@ -7,4 +7,8 @@
 1. [Authentication](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/6.-Authentication)
 1. [Patents Database](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/7.-Patents-Database)
 1. [Amazon S3 buckets](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/8.-Amazon-S3-buckets)
+1. [Functions](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/9.-Functions)
+1. [Text mining](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/10.-Text-mining)
+1. [USPTO](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/11.-USPTO)
+1. [Bioinformatics](https://github.com/patent-analysis/OpenPSV-Documentation/wiki/12.-Bioinformatics)
 
