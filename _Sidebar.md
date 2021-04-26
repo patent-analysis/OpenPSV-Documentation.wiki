@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/patent-analysis/OpenPSV-Documentation/wiki)
